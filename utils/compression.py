@@ -86,7 +86,7 @@ def compress_pdf_pypdf(input_path, output_path):
         
         # Remove duplicate objects
         try:
-            writer.compress_identical_objects(remove_identicals=True, remove_orphans=True)
+            writer.compress_identical_objects()
         except Exception as e:
             print(f"      Warning: Could not compress identical objects: {e}")
         
